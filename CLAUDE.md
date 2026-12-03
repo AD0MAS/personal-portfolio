@@ -1,3 +1,3 @@
-# Project rules
+@AGENTS.md
 
-Dashes: always en dash – (never em dash —) in UI, content, metadata and commit messages.
+<!-- Shared rules live in AGENTS.md (also read by Codex). Add only Claude Code-specific rules here. -->
