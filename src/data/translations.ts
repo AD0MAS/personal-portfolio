@@ -36,9 +36,9 @@ export const translations: Record<Language, Translations> = {
       entries: {
         tutor: {
           role: 'Mathematics Tutor',
-          period: '2025 - Present',
+          period: '2025 – Present',
           org: 'Self-employed',
-          description: 'Teaching mathematics to 15 students, grades 5-12.',
+          description: 'Teaching mathematics to 15 students, grades 5–12.',
         },
         lifeguard: {
           role: 'Lifeguard',
@@ -49,8 +49,8 @@ export const translations: Record<Language, Translations> = {
         },
         technician: {
           role: 'Technician Assistant',
-          period: 'Summers 2021-2024',
-          org: 'TPS - Technological Service Solutions',
+          period: 'Summers 2021–2024',
+          org: 'TPS – Technological Service Solutions',
           description:
             'Assisted with installation and configuration of security systems and technical infrastructure.',
         },
@@ -150,9 +150,9 @@ export const translations: Record<Language, Translations> = {
       entries: {
         tutor: {
           role: 'Matematikos korepetitorius',
-          period: '2025 - dabar',
+          period: '2025 – dabar',
           org: 'Individuali veikla',
-          description: 'Mokau matematiką 15 moksleivių (5-12 klasės).',
+          description: 'Mokau matematiką 15 moksleivių (5–12 klasės).',
         },
         lifeguard: {
           role: 'Gelbėtojas',
@@ -163,8 +163,8 @@ export const translations: Record<Language, Translations> = {
         },
         technician: {
           role: 'Technikas asistentas',
-          period: '2021-2024 m. vasaros',
-          org: 'TPS - Technologinių paslaugų sprendimai',
+          period: '2021–2024 m. vasaros',
+          org: 'TPS – Technologinių paslaugų sprendimai',
           description:
             'Padėjau diegti ir konfigūruoti saugos sistemas bei techninę infrastruktūrą.',
         },
