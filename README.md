@@ -22,11 +22,11 @@ A single-page developer portfolio built with React, TypeScript, and Vite. Serves
 
 | Light mode                                            | Dark mode                                           |
 | ----------------------------------------------------- | --------------------------------------------------- |
-| ![Hero - light mode](docs/screenshots/hero-light.png) | ![Hero - dark mode](docs/screenshots/hero-dark.png) |
+| ![Hero – light mode](docs/screenshots/hero-light.png) | ![Hero – dark mode](docs/screenshots/hero-dark.png) |
 
 | Lithuanian                                         | Mobile view                                      |
 | -------------------------------------------------- | ------------------------------------------------ |
-| ![Hero - Lithuanian](docs/screenshots/hero-lt.png) | ![Mobile view](docs/screenshots/mobile-view.png) |
+| ![Hero – Lithuanian](docs/screenshots/hero-lt.png) | ![Mobile view](docs/screenshots/mobile-view.png) |
 
 ## Tech stack
 
